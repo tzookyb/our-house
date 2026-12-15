@@ -1,0 +1,12 @@
+{
+  "name": "@our-house/be",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc"
+  },
+  "type": "module",
+  "dependencies": {
+    "@our-house/shared": "workspace:*"
+  }
+}

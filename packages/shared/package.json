@@ -1,0 +1,14 @@
+{
+  "name": "@our-house/shared",
+  "version": "0.0.0",
+  "private": true,
+  "main": "./src/index.ts",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc"
+  },
+  "type": "module",
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
+}
